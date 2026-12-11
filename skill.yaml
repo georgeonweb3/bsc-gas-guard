@@ -1,0 +1,5 @@
+name: "bsc_gas_guard"
+title: "BSC Gas Guard"
+description: "Read-only gas guard for BNB Chain: live gas price snapshot with cheap/expensive bands, per-transaction gas estimation in USD before signing, a hard gas-budget gate, and batch-mint economics (expected net and break-even fill rate). Built to stop blind gas spends after the 2026-11-04 BBF batch paid $0.303 gas into a 4x intraday gas spike. Never signs, approves or pays."
+category: "Finance"
+include_in_prompt: true
